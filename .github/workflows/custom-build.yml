@@ -45,20 +45,8 @@ on:
         description: "[显示] 二维调色盘浮窗 + Fn 长按呼出调色盘 (依赖 LUT；关闭时 Fn 默认透传，启用 LUT 可在操控页开启长按呼出滤镜)"
         type: boolean
         default: false
-      feat_aspect:
-        description: "[显示] 纵横比构图遮罩工作台"
-        type: boolean
-        default: false
       feat_pb_focus:
         description: "[显示] 单张回放自动显示合焦框 (依赖原厂全触控)"
-        type: boolean
-        default: false
-      feat_hires:
-        description: "[影像] 4.9K 超采与全幅合并采样高码率录制"
-        type: boolean
-        default: false
-      feat_safety_shutter:
-        description: "[影像] 自定义最低安全快门"
         type: boolean
         default: false
       feat_focus_bracket:
@@ -325,3 +313,4 @@ jobs:
             dist/build_manifest.txt
             dist/SHA256SUMS.txt
           retention-days: 30
+
